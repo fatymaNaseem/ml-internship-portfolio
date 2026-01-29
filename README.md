@@ -11,7 +11,17 @@ This repository documents machine learning tasks completed during my internship 
 - Model Evaluation and Analysis
 
 ## Individual Task Repositories
-(Links will be added below)
+https://github.com/fatymaNaseem/week-1-task
+https://github.com/fatymaNaseem/TASK.2
+http://github.com/fatymaNaseem/week-3-task
+https://github.com/fatymaNaseem/TASK.3
+https://github.com/fatymaNaseem/week-4-task
+https://github.com/fatymaNaseem/TASK.4
+https://github.com/fatymaNaseem/week-5-task
+https://github.com/fatymaNaseem/week-6-task
+https://github.com/fatymaNaseem/TASK.6
+https://github.com/fatymaNaseem/task-6-7
+https://github.com/fatymaNaseem/task-7-8
 
 ## Tools Used
 Python, NumPy, Pandas, scikit-learn, Matplotlib
